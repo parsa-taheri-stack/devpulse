@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-sans: "Geist", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --color-canvas: #0b0e14;
+  --color-surface: #0b0e14;
+  --color-panel: #121722;
+  --color-overlay: #182030;
+  --color-ink: #f1f5f9;
+  --color-ink-muted: #8b9bb4;
+  --color-hairline: #232d42;
+
+  --color-accent: #6366f1;
+  --color-accent-hover: #4f46e5;
+  --color-accent-soft: #1e1f3b;
+  --color-on-accent: #ffffff;
+
+  --color-info: #38bdf8;
+  --color-info-soft: #0f2736;
+  --color-success: #10b981;
+  --color-success-soft: #0d2821;
+  --color-danger: #f43f5e;
+  --color-danger-soft: #2d131d;
+  --color-warning: #f59e0b;
+  --color-warning-soft: #2b200e;
+
+  --text-display: 2.25rem;
+  --text-display-sm: 1.75rem;
+  --text-title: 1.5rem;
+  --text-heading: 1.125rem;
+  --text-lead: 0.9375rem;
+  --text-body: 0.875rem;
+  --text-subtext: 0.8125rem;
+  --text-caption: 0.75rem;
+  --text-code: 0.8125rem;
+  --text-code-xs: 0.6875rem;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  --duration-fast: 120ms;
+  --duration-normal: 220ms;
+  --duration-exit: 150ms;
+
+  --ease-standard: ease-out;
+  --ease-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-exit: cubic-bezier(0.3, 0, 1, 1);
+
+  --shadow-none: none;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  * {
+    border-color: var(--color-hairline);
+  }
+}
