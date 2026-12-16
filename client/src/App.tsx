@@ -1,10 +1,7 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Counter from "./components/Counter";
+import { Router } from "./components/";
+import { Auth } from "./pages/";
 
 export default function App() {
-  return (
-    <div className="mx-auto my-gutter-lg w-fit px-10 py-gutter-sm text-heading font-mono  rounded-xl">
-      <Counter />
-    </div>
-  );
+  const isLogin = false;
+  return <div> {isLogin ? <Router /> : <Auth />} </div>;
 }
